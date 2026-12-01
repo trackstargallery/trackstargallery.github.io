@@ -181,15 +181,19 @@ document.addEventListener("DOMContentLoaded", () => {
   const slideshow = document.getElementById("hero-slideshow");
 
     const images = [
-    { src: "images/Horizon1.jpg", game: "Horizon", cover: "title-covers/HorizonTitle.jpg" },
     { src: "images/Horizon2.jpg", game: "Horizon", cover: "title-covers/HorizonTitle.jpg" },
     { src: "images/Horizon3.jpg", game: "Horizon", cover: "title-covers/HorizonTitle.jpg" },
     { src: "images/Horizon4.jpg", game: "Horizon", cover: "title-covers/HorizonTitle.jpg" },
-    { src: "images/Horizon5.jpg", game: "Horizon", cover: "title-covers/HorizonTitle.jpg" },
     { src: "images/Horizon6.jpg", game: "Horizon", cover: "title-covers/HorizonTitle.jpg" },
     { src: "images/Horizon7.jpg", game: "Horizon", cover: "title-covers/HorizonTitle.jpg" },
     { src: "images/Horizon8.jpg", game: "Horizon", cover: "title-covers/HorizonTitle.jpg" },
-    { src: "images/Horizon9.jpg", game: "Horizon", cover: "title-covers/HorizonTitle.jpg" },
+
+    { src: "images/Blood Feuds, Ancient and Modern.jpg", game: "GTA VI", cover: "title-covers/GTAVITitle.jpg" },
+    { src: "images/You are a good man, Jason.jpg", game: "GTA VI", cover: "title-covers/GTAVITitle.jpg" },
+    { src: "images/Overlook1.jpg", game: "GTA VI", cover: "title-covers/GTAVITitle.jpg" },
+    { src: "images/Unbreakable.jpg", game: "GTA VI", cover: "title-covers/GTAVITitle.jpg" },
+    { src: "images/Arthur.jpg", game: "GTA VI", cover: "title-covers/GTAVITitle.jpg" },
+    { src: "images/Treasure Hunt.jpg", game: "GTA VI", cover: "title-covers/GTAVITitle.jpg" },
 
     { src: "images/Wolverine1.jpg", game: "Wolverine", cover: "title-covers/WolvTitle.jpg" },
     { src: "images/Wolverine2.jpg", game: "Wolverine", cover: "title-covers/WolvTitle.jpg" },
